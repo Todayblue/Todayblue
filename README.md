@@ -1,15 +1,12 @@
 ## Hi, I'm Blue 👋
 
-I'm a software engineer based in Bangkok, Thailand. I build web applications and backend services, with a particular interest in software architecture and observability.
+I'm a software engineer based in Bangkok, Thailand. I build web applications and backend services.
 
-I like figuring out how things work, from tracing a slow API request to understanding how a robot finds its way around a room.
+I enjoy figuring out how things work and finding better ways to build them.
 
-### Selected projects
+### Interests
 
-- **[Grafana Observability Lab](https://github.com/Todayblue/grafana-observability-lab)** — A hands-on lab for exploring metrics, logs, and distributed tracing.
-- **[Echo](https://github.com/Todayblue/Echo)** — A community platform for sharing posts, joining discussions, and voting.
-- **[Go Auth](https://github.com/Todayblue/go-auth)** — An authentication API built with hexagonal architecture.
-
-### Currently exploring
-
-Computer vision, object detection, and robot navigation with ROS 2.
+- Software architecture and observability
+- Developer tools and automation
+- Machine learning and computer vision
+- Robotics and edge AI
